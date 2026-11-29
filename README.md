@@ -134,6 +134,12 @@ docker compose exec backup sh /ops/restore-check.sh /backups/iban-YYYYMMDDTHHMMS
 
 ---
 
+## Скил для агентів
+
+У репозиторії є скил [`ibanlink-setup`](.agents/skills/ibanlink-setup/SKILL.md) — покроковий runbook налаштування IBAN Link на Vercel + Neon для AI-агентів: розгортання, отримувач, поля й тригери KeepinCRM, тест контракту, активація, Telegram. Інструменти, що підтримують Agent Skills (папка `.agents/skills/`), підхоплюють його автоматично.
+
+---
+
 ## Локальна розробка та тестування
 
 👉 Детальна інструкція: [Локальна розробка та тестування](docs/local-development.md).

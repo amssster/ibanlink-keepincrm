@@ -18,6 +18,7 @@ output/
 *.tsbuildinfo
 
 .vscode/
+.vercel/
 .kilo/
 .claude/
 .codegraph/
